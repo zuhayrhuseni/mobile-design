@@ -1,0 +1,6 @@
+{
+  "mcpServers": {
+    "figma": { "type": "http", "url": "https://mcp.figma.com/mcp" },
+    "mobilebuild": { "command": "npx", "args": ["-y", "mobilebuildmcp@latest", "mcp"] }
+  }
+}

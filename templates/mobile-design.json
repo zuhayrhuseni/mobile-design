@@ -1,0 +1,25 @@
+{
+  "framework": "swiftui",
+  "source": "ios/App",
+  "skip": ["ios/App/Design/Theme.swift"],
+  "exceptions": "design-exceptions.txt",
+  "tokens": {
+    "colour": "Theme.Palette",
+    "font": "a Font token",
+    "space": "Theme.Space",
+    "radius": "Theme.Radius",
+    "size": "Theme.Size",
+    "shadow": "Theme.Shadow",
+    "motion": "Theme.Motion"
+  },
+  "extra_rules": {},
+  "ignore": [],
+  "require_screenshots": true,
+  "flows": "ios/flows",
+  "ios": {
+    "app_id": "com.example.app",
+    "app_path": "ios/.build/Build/Products/Debug-iphonesimulator/App.app",
+    "state_env": "APP_SCREEN",
+    "launch_env": {}
+  }
+}

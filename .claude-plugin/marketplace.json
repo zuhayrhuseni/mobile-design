@@ -1,0 +1,8 @@
+{
+  "name": "mobile-design",
+  "description": "Brand-aware mobile design with a visual feedback loop.",
+  "owner": { "name": "mobile-design" },
+  "plugins": [
+    { "name": "mobile-design", "source": "./", "description": "Brand-aware mobile design with a visual feedback loop." }
+  ]
+}

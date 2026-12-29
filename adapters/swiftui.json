@@ -1,0 +1,25 @@
+{
+  "files": "*.swift",
+  "ui": "^\\s*import SwiftUI\\b",
+  "preview_starts": "#Preview",
+  "names": {
+    "NAMES": "white|black|red|orange|yellow|green|mint|teal|cyan|blue|indigo|purple|pink|brown|gray",
+    "STYLES": "largeTitle|title|title2|title3|headline|subheadline|body|callout|footnote|caption|caption2",
+    "CURVES": "easeOut|easeIn|easeInOut|linear|spring|snappy|bouncy|smooth|interactiveSpring|interpolatingSpring|timingCurve"
+  },
+  "rules": {
+    "colour": {
+      "sight": ["\\b(?:UI)?Color\\(\\s*(?:hex|red|hue|white|displayP3|\\.)", "\\b(?:UI)?Color\\.(?:{NAMES}|system\\w+)\\b", "(?<![\\w)\\]?\\\\])\\.(?:{NAMES})\\b(?!\\()"],
+      "fraction_in": ["\\.opacity\\(", "\\.withAlphaComponent\\("]
+    },
+    "font": {
+      "sight": ["\\.font\\(\\s*\\.system\\(", "\\bFont\\.system\\(", "\\.systemFont\\(", "\\.font\\(\\s*\\.(?:{STYLES})\\b"],
+      "number_in": ["\\.tracking\\("]
+    },
+    "space": { "number_in": ["\\.padding\\(", "(?<=[(\\s])spacing:"] },
+    "radius": { "number_in": ["cornerRadius:", "\\.cornerRadius\\("] },
+    "size": { "number_in": ["\\.frame\\(", "lineWidth:"] },
+    "shadow": { "sight": ["\\.shadow\\(\\s*color:"] },
+    "motion": { "number_in": ["\\.(?:{CURVES})\\("] }
+  }
+}

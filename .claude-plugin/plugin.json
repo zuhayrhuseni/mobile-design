@@ -1,0 +1,18 @@
+{
+  "name": "mobile-design",
+  "version": "0.1.0",
+  "description": "Brand-aware mobile design with a visual feedback loop: research, build to your DESIGN.md, photograph the running app, critique, fix, verify. SwiftUI first.",
+  "keywords": [
+    "design",
+    "ios",
+    "swiftui",
+    "design-system",
+    "screenshots",
+    "maestro",
+    "mobbin"
+  ],
+  "author": {
+    "name": "Zuhayr Huseni"
+  },
+  "license": "MIT"
+}

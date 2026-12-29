@@ -1,0 +1,7 @@
+# What a person does in this flow, and what must be true at the end.
+# env: APP_SCREEN=home
+appId: com.example.app
+---
+- extendedWaitUntil: {visible: "Home", timeout: 12000}
+- takeScreenshot: 1-start
+# Typing hides the keyboard: tap the field again and wait for a key before judging it.
